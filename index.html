@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mealify</title>
+
+    <!-- Google Fonts Links -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Amatic+SC:wght@400;700&family=Inter:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/all.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <link rel="stylesheet" href="./css/media.css" />
+  </head>
+  <body>
+    <!-- Navigation Bar Section -->
+    <nav>
+      <div class="container">
+        <h1>
+          <a href="index.html" class="logo">Mealify</a>
+        </h1>
+        <ul class="nav-links">
+          <li><a href="#" class="close-icon"><i class="fa-solid fa-xmark"></i></a></li>
+          <li>
+            <a href="#home-section">Home</a>
+          </li>
+          <li>
+            <a href="#chefs-section">Chefs</a>
+          </li>
+          <li>
+            <a href="#gallery-section">Gallery</a>
+          </li>
+          <li>
+            <a href="#contact-section">Contact</a>
+          </li>
+        </ul>
+
+        <div class="theme-toggle">
+          <label for="theme-switch" class="dark">
+            <i class="fa-solid fa-moon"></i>
+          </label>
+          <label for="theme-switch" class="light">
+            <i class="fa-regular fa-sun"></i>
+          </label>
+          <input type="checkbox" id="theme-switch" class="theme-switch" hidden />
+        </div>
+
+        <a href="#" class="menu-icon">
+          <i class="fa-solid fa-bars"></i>
+        </a>
+      </div>
+    </nav>
+
+    <!-- Hero Banner Section -->
+    <header class="hero-banner section-bg">
+      <div class="container">
+        <div class="banner-content">
+          <h2>
+            Enjoy Your Healthy <br />
+            Delicious Food
+          </h2>
+          <p>
+            Sed autem laudantium dolores. Voluptatem itaque ea consequatur eveniet. Eum quas beatae cumque eum quaerat.   </p>
+          <div class="action-buttons">
+            <a class="btn btn-primary">book a table </a>
+            <a class="video-button"
+              ><div class="play-icon">
+                <i class="fa-solid fa-play"></i>
+              </div>
+              watch a video </a
+            >
+          </div>
+        </div>
+        <picture>
+          <img
+            src="./img/hero-img.png"
+            alt="Artfully arranged dish with fresh vegetables and artisan bread"
+          />
+        </picture>
+      </div>
+    </header>
+
+    <!-- Culinary Team Section -->
+    <section class="culinary-team">
+      <div class="container">
+        <div class="section-header">
+          <h2>Cheef</h2>
+          <p> Our <span> Proffesional </span> Chefs</p>
+        </div>
+
+        <div class="team-members">
+          <div class="member-card">
+            <picture>
+              <img
+                src="./img/chefs-1.jpg"
+                alt="Head Chef Michael Brown"
+              />
+            </picture>
+            <div class="member-info">
+              <h3>Walter White</h3>
+              <span>Master Chef</span>
+              <p>
+                Velit aut quia fugit et et. Dolorum ea voluptate vel tempore tenetur ipsa quae aut. Ipsum exercitationem iure minima enim corporis et voluptate.              </p>
+            </div>
+            
+          </div>
+          <div class="member-card">
+            <picture>
+              <img
+                src="./img/chefs-2.jpg"
+                alt="Pastry Chef Emily Johnson"
+              />
+            </picture>
+            <div class="member-info">
+              <h3>Sarah Jhonson</h3>
+              <span>Patissier</span>
+              <p>
+                Quo esse repellendus quia id. Est eum et accusantium pariatur fugit nihil minima suscipit corporis. Voluptate sed quas reiciendis animi neque sapiente.              </p>
+            </div>
+            
+          </div>
+          <div class="member-card">
+            <picture>
+              <img
+                src="./img/chefs-3.jpg"
+                alt="Sous Chef David Wilson"
+              />
+            </picture>
+            <div class="member-info">
+              <h3>William Anderson</h3>
+              <span>Cook</span>
+              <p>
+                Vero omnis enim consequatur. Voluptas consectetur unde qui molestiae deserunt. Voluptates enim aut architecto porro aspernatur molestiae modi.              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Food Gallery Section -->
+    <section class="food-gallery section-bg">
+      <div class="container">
+        <div class="section-header">
+          <h2>FOOD GALLERY</h2>
+          <p>Explore <span> Our Creations </span></p>
+        </div>
+        <div class="gallery-grid">
+          <picture class="pizza-item">
+            <img
+              src="./img/meal-1.jpg"
+              alt="Hawaiian pizza with ham and pineapple"
+            />
+            <div class="image-overlay">
+              <h2 class="dish-name">Pizza</h2>
+              <p>Hawaiian pizza with ham and pineapple</p>
+            </div>
+          </picture>
+          <picture class="Levitation pizza">
+            <img
+              src="./img/meal-4.jpg"
+              alt="Levitation pizza on black background."
+            />
+            <div class="image-overlay">
+              <h2 class="dish-name">Levitation pizza</h2>
+              <p>Levitation pizza on black background.</p>
+            </div>
+          </picture>
+          <picture class="Beef steaks">
+            <img
+              src="./img/meal-2.jpg"
+              alt="Tasty beef steaks flying above cast iron grate with fire flames."
+            />
+            <div class="image-overlay">
+              <h2 class="dish-name">Beef Steaks</h2>
+              <p>Tasty beef steaks flying above cast iron grate with fire flames.</p>
+            </div>
+          </picture>
+          <picture class="Frittata">
+            <img
+              src="./img/meal-7.jpg"
+              alt="Traditional Italian frittata with fresh ingredients"
+            />
+            <div class="image-overlay">
+              <h2 class="dish-name">Frittata</h2>
+              <p>Frittata or potato pie in a ceramic plate</p>
+            </div>
+          </picture>
+          <picture class="burger">
+            <img
+              src="./img/meal-3.jpg"
+              alt="grass fed bison hamburger with chips & beer"
+            />
+            <div class="image-overlay">
+              <h2 class="dish-name"> Burger</h2>
+              <p>grass fed bison hamburger with chips & beer</p>
+            </div>
+          </picture>
+          <picture class="Crispy Fried Chicken">
+            <img src="./img/meal-5.jpg" alt="Golden brown chicken legs with a crunchy coating and juicy meat" />
+            <div class="image-overlay">
+              <h2 class="dish-name"> Crispy Fried Chicken</h2>
+              <p>Golden brown chicken legs with a crunchy coating and juicy meat</p>
+            </div>
+          </picture>
+          <picture class="Lyulya kebab">
+            <img src="./img/meal-6.jpg" alt="Tender and juicy skewers of ground lamb or beef, flavored with aromatic spices and herbs" />
+            <div class="image-overlay">
+              <h2 class="dish-name">Lyulya kebab</h2>
+              <p>Tender and juicy skewers of ground lamb or beef, flavored with aromatic spices and herbs</p>
+            </div>
+          </picture>
+        </div>
+      </div>
+    </section>
+    <!-- Contact Information Section -->
+    <section class="contact-info">
+      <div class="container">
+        <div class="section-header">
+          <h2>CONTACT</h2>
+          <p>Need Help ?  <span> Contact Us </span></p>
+        </div>
+        <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.3614657904027!2d-74.0035627758829!3d40.71005857139385!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a22a3bda30d%3A0xb89d1fe6bc499443!2sDowntown.%20Conference%20Center!5e0!3m2!1sar!2seg!4v1745028840041!5m2!1sar!2seg" title="example-content">
+
+        ></iframe>
+        <div class="contact-methods">
+          <div class="location-info">
+            <div class="icon-box">
+              <i class="fa-regular fa-map"></i>
+            </div>
+            <div class="info-content">
+            <h3>Our Address</h3>
+            <p>A108 Adam Street, New York, NY 535022</p>
+            </div>
+          </div>
+          <div class="email-info">
+            <div class="icon-box">
+              <i class="fa-regular fa-envelope"></i>
+            </div>
+            <div class="info-content">
+              <h3>Email Us</h3>
+              <p>contact@example.com</p>
+            </div>
+          </div>
+          <div class="phone-info">
+            <div class="icon-box">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div class="info-content">
+              <h3>Call Us</h3>
+              <p>+1 5589 55488 55</p>
+            </div>
+          </div>
+          <div class="hours-info">
+            <div class="icon-box">
+              <i class="fa-solid fa-share-nodes"></i>
+            </div>
+            <div class="info-content">
+              <h3>Opening Hours</h3>
+              <p><span>Mon-Sat:</span> 11AM - 23PM; <span>Sunday</span> : Closed</p>
+          </div>
+
+          
+          </div>
+        </div>
+        <form class="contact-form">
+          <div class="form-inputs">
+            <input type="text" placeholder="Your  Name" />
+            <input type="email" placeholder="Your Email"  />
+          </div>
+          <input type="text" placeholder=" Subject" />
+          <textarea placeholder=" Message" name="message"></textarea>
+          <button class="btn btn-primary" type="submit">send Message</button>
+        </form>
+      </div>
+    </section>
+
+    <!-- Page Footer Section -->
+    <footer>
+      <div class="container">
+        <div class="brand-info">
+          <div>
+            <img src="./img/favicon.png" alt="Mealify " />
+            <h2 class="logo">Mealify</h2>
+          </div>
+          <p>
+            Mealify is a restaurant landing page that offers a delicious dining experience to its customers.          </p>
+          <h3>Connect With Us</h3>
+        </div>
+        <div class="newsletter-section">
+          <div class="newsletter-box">
+            <h3>Subscribe our Newsletterr</h3>
+           <p>Don't miss out on our latest menu updates and exclusive offers - join our newsletter today and stay up-to-date with all things Mealify!</p>           
+             
+           <div class="newsletter-form">
+              <input type="email" placeholder="Your Email Address" />
+              <button class="btn btn-primary">
+                <i class="fa-solid fa-envelope"></i> Subscribe
+              </button>
+            </div>
+          </div>
+          <div class="site-links">
+            <h3>Quick Links</h3>
+            <ul>
+              <li>
+                <a href="#">Menu</a>
+              </li>
+              <li>
+                <a href="#">About Us</a>
+              </li>
+              <li>
+                <a href="#">Testimonial</a>
+              </li>
+              <li>
+                <a href="#">Contact </a>
+              </li>
+              <li>
+                <a href="#">Promo</a> 
+              </li>
+              <li>
+                <a href="#">Our Partners</a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-contact">
+          <h3>Get in Touch</h3>
+          <ul>
+            <li>
+                <i class="fa-solid fa-location-dot"></i>
+            <span>A108 Adam Street, New York, NY 535022</span>
+            </li>
+            
+            <li>
+                <i class="fa-solid fa-envelope"></i>
+                <a href="#">contact@example.com</a>
+            </li>
+            <li>
+                <i class="fa-solid fa-phone"></i>
+                <a href="#">+1 5589 55488 55</a>
+            </li>
+        </ul>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
